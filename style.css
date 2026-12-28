@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+:root { --bg:#eef2f8; --card:#ffffff; --ink:#17233b; --muted:#5b6780; --line:#d5dceb; --accent:#2d4ea3; --bad:#b3261e; --good:#1d7a46; }
+body { margin:0; font-family: "Segoe UI", Arial, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+header { background:var(--accent); color:#fff; text-align:center; padding:24px 16px; }
+header h1 { margin:0 0 4px; font-size:1.7rem; }
+header p { margin:0; opacity:.9; }
+main { max-width:720px; margin:0 auto; padding:20px 16px 40px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:18px; }
+h2 { margin:0 0 14px; font-size:1.15rem; }
+label { display:block; font-weight:600; font-size:.9rem; margin-bottom:4px; }
+input { width:100%; padding:9px 10px; border:1px solid var(--line); border-radius:6px; font:inherit; color:var(--ink); }
+input:focus, button:focus-visible { outline:3px solid #9db4ee; outline-offset:1px; }
+input.invalid { border-color:var(--bad); background:#fdf1f0; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
+.row { display:grid; grid-template-columns:2fr 1fr auto; gap:8px; margin-bottom:8px; }
+button { padding:10px 16px; border-radius:6px; border:1px solid var(--accent); background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
+button.secondary { background:#fff; color:var(--accent); }
+.actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+#error { color:var(--bad); font-weight:600; min-height:1.4em; margin:10px 0 0; }
+.summary { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; text-align:center; margin-bottom:14px; }
+.summary div { border:1px solid var(--line); border-radius:8px; padding:10px 4px; }
+.summary span { display:block; color:var(--muted); font-size:.8rem; }
+.summary strong { font-size:1.3rem; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+.pass { color:var(--good); font-weight:700; }
+.fail { color:var(--bad); font-weight:700; }
+@media (max-width:520px) {
+  .two { grid-template-columns:1fr; }
+  .summary { grid-template-columns:1fr 1fr; }
+  .row { grid-template-columns:1fr 90px auto; }
+  .row button { padding:8px 10px; }
+}
