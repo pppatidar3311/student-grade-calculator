@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Student Grade Calculator</h1>
+  <p>Enter your marks to get total, percentage, grade and result</p>
+</header>
+
+<main>
+  <form id="gradeForm" class="card" novalidate>
+    <h2>Student details</h2>
+    <div class="two">
+      <div><label for="studentName">Student name</label><input id="studentName" autocomplete="off"></div>
+      <div><label for="rollNo">Roll number</label><input id="rollNo" autocomplete="off"></div>
+    </div>
+
+    <h2>Subject marks (out of 100)</h2>
+    <div id="subjects"></div>
+
+    <div class="actions">
+      <button type="button" class="secondary" id="addBtn">Add subject</button>
+      <button type="submit">Calculate result</button>
+      <button type="button" class="secondary" id="resetBtn">Reset</button>
+    </div>
+    <p id="error" role="alert"></p>
+  </form>
+
+  <section id="result" class="card" hidden>
+    <h2 id="resultTitle">Result</h2>
+    <div class="summary">
+      <div><span>Total</span><strong id="total"></strong></div>
+      <div><span>Percentage</span><strong id="percentage"></strong></div>
+      <div><span>Grade</span><strong id="grade"></strong></div>
+      <div><span>Result</span><strong id="status"></strong></div>
+    </div>
+    <table>
+      <thead><tr><th>Subject</th><th>Marks</th><th>Grade</th></tr></thead>
+      <tbody id="resultRows"></tbody>
+    </table>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
